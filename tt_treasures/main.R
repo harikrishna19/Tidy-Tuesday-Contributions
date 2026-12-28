@@ -93,7 +93,7 @@ stats_text <- paste0(
   "Total finds: ", comma(total_finds), "\n",
   "England: ", percent(england_share, accuracy = 1), "\n",
   "Most finds: ", top_area$Area, " (", comma(top_area$total), ")\n",
-  "Yearly: ~", round(early_avg), " to ", comma(f(2025)), "*\n",
+  # "Yearly: ~", round(early_avg), " to ", comma(f(2025)), "*\n",
   "COVID: ", comma(f(2019)), " to ", comma(f(2020)), " (2019–20)\n",
   "Rising: ", rise$Area, " (+", round(rise$change), "/yr)\n",
   "Falling: ", fall$Area, " (", round(fall$change), "/yr)"
